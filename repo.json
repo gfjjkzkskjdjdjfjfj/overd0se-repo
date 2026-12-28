@@ -3,10 +3,10 @@
   "version": 1,
   "tweaks": [
     {
-      "id": "com.overd0se.anitime",
-      "name": "AniTime",
+      "id": "com.overd0se.reborntime",
+      "name": "RebornTime",
       "version": "1.0.0",
-      "author": "overd0se port",
+      "author": "overd0se",
       "description": "Animated/static image-based lock screen clock. После установки настройки открываются по тапу на AniTime во вкладке Installed.",
       "package": "packages/anitime.zip",
       "sha256": "8a0e4382dc413643d9b801cd60973e9559c9e158ea4bcc5fe277aaa98dbe05ac",
