@@ -7,11 +7,11 @@
       "name": "RebornTime",
       "version": "1.0.0",
       "author": "overd0se",
-      "description": "Animated/static image-based lock screen clock. После установки настройки открываются по тапу на AniTime во вкладке Installed.",
-      "package": "packages/anitime.zip",
-      "sha256": "8a0e4382dc413643d9b801cd60973e9559c9e158ea4bcc5fe277aaa98dbe05ac",
-      "size": 126490,
-      "icon": "clock"
+      "description": "Animated/static image-based lock screen clock. After installation, settings open when you tap RebornTime in the Installed tab.",
+      "package": "packages/reborntime.zip",
+      "sha256": "3e175b374e77594404beede1c10baa173026bbfd994c18fd8b645c62c4b7c944",
+      "size": 268138,
+      "icon": "https://raw.githubusercontent.com/gfjjkzkskjdjdjfjfj/overd0se-repo/main/icons/reborntime.png"
     }
   ]
 }
