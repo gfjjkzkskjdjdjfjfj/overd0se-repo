@@ -12,6 +12,17 @@
       "sha256": "3e175b374e77594404beede1c10baa173026bbfd994c18fd8b645c62c4b7c944",
       "size": 268138,
       "icon": "https://raw.githubusercontent.com/gfjjkzkskjdjdjfjfj/overd0se-repo/main/icons/reborntime.png"
+    },
+    {
+      "id": "com.overd0se.roundicons",
+      "name": "Round Icons",
+      "version": "1.0.0",
+      "author": "overd0se",
+      "description": "Circular home screen icons with Liquid Glass clipping and optional background refresh. After installation, settings open when you tap Round Icons in the Installed tab.",
+      "package": "packages/roundicons.zip",
+      "sha256": "b31188d7f1f5f740e22bf7934180e251742fc93ecff42e49923738fed9dfdc79",
+      "size": 551967,
+      "icon": "https://raw.githubusercontent.com/gfjjkzkskjdjdjfjfj/overd0se-repo/main/icons/roundicons.png"
     }
   ]
 }
