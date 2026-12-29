@@ -23,6 +23,17 @@
       "sha256": "b31188d7f1f5f740e22bf7934180e251742fc93ecff42e49923738fed9dfdc79",
       "size": 551967,
       "icon": "https://raw.githubusercontent.com/gfjjkzkskjdjdjfjfj/overd0se-repo/main/icons/roundicons.png"
+    },
+    {
+      "id": "com.overd0se.ipaddock",
+      "name": "iPad Dock",
+      "version": "1.0.0",
+      "author": "overd0se",
+      "description": "iPad-style floating dock on iPhone: 20 user icons + 3 recent apps, divider, and App Library pod. After installation, settings open when you tap iPad Dock in the Installed tab.",
+      "package": "packages/ipaddock.zip",
+      "sha256": "8aaf6c63be2fa2345266b24a8ed2818c10d834fcbb9098022c4251ac336d075f",
+      "size": 13716,
+      "icon": "https://raw.githubusercontent.com/gfjjkzkskjdjdjfjfj/overd0se-repo/main/icons/ipaddock.png"
     }
   ]
 }
