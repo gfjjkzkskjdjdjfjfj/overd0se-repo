@@ -34,6 +34,17 @@
       "sha256": "20837b67e6b4783c8b088f9e6e849e071aedba7b3b4499bd5300b5ef4839d5eb",
       "size": 628859,
       "icon": "https://raw.githubusercontent.com/gfjjkzkskjdjdjfjfj/overd0se-repo/main/icons/ipaddock.png"
+    },
+    {
+      "id": "com.overd0se.showtouches",
+      "name": "Show Touches",
+      "version": "1.0.0",
+      "author": "overd0se",
+      "description": "White touch indicator dots over every app, like Android Show taps. Supports up to 5 simultaneous touches. After installation, settings open when you tap Show Touches in the Installed tab.",
+      "package": "packages/showtouches.zip",
+      "sha256": "9ec09e4a9b75b550a39f4b02c0d14a704e4aa3b81ea9b0aff4d7befbc1de2453",
+      "size": 144836,
+      "icon": "https://raw.githubusercontent.com/gfjjkzkskjdjdjfjfj/overd0se-repo/main/icons/showtouches.png"
     }
   ]
 }
